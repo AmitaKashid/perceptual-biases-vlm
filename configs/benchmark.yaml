@@ -1,0 +1,47 @@
+benchmark:
+  seed: 2026
+  image_size: 384
+  stimuli_per_category: 25
+  prompt_paraphrases: 3
+  output_dir: data/stimuli
+  results_dir: data/results
+
+models:
+  - id: qwen2-vl-7b
+    display_name: Qwen2-VL 7B
+    provider: local_hf
+  - id: llava-1.6
+    display_name: LLaVA 1.6
+    provider: local_hf
+  - id: gpt-4o
+    display_name: GPT-4o
+    provider: openai
+  - id: gemini-1.5-pro
+    display_name: Gemini 1.5 Pro
+    provider: google
+
+categories:
+  - muller_lyer
+  - ebbinghaus
+  - ponzo
+  - brightness_contrast
+  - gestalt_grouping
+  - object_counting
+
+replay_profile:
+  qwen2-vl-7b:
+    illusion_bias_rate: 0.47
+    nonillusion_error_rate: 0.23
+    consistency_anchor: 0.75
+  llava-1.6:
+    illusion_bias_rate: 0.55
+    nonillusion_error_rate: 0.28
+    consistency_anchor: 0.70
+  gpt-4o:
+    illusion_bias_rate: 0.30
+    nonillusion_error_rate: 0.13
+    consistency_anchor: 0.87
+  gemini-1.5-pro:
+    illusion_bias_rate: 0.35
+    nonillusion_error_rate: 0.17
+    consistency_anchor: 0.83
