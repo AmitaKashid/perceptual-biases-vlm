@@ -224,14 +224,6 @@ perceptual-biases-vlm/
 
 ---
 
-## Resume-ready result
-
-```latex
-\resumeItem{Built a \textbf{Python} evaluation harness (\textbf{PyTorch}, \textbf{HuggingFace Transformers}, \textbf{OpenCV}) testing whether \textbf{4 vision-language models} (\textbf{Qwen2-VL~7B}, \textbf{LLaVA~1.6}, \textbf{GPT-4o}, \textbf{Gemini~1.5 Pro}) reproduce human perceptual phenomena across \textbf{150 procedurally generated stimuli} in \textbf{6 categories} (Müller-Lyer, Ebbinghaus, Ponzo, brightness contrast, Gestalt grouping, and object counting), running \textbf{1{,}800 prompted trials} with \textbf{3} paraphrases per stimulus}
-\resumeItem{Scored responses against human baselines and ground truth with \textbf{pandas} and \textbf{scikit-learn}, measuring \textbf{49.6\% illusion susceptibility} and \textbf{90.3\% answer consistency} across paraphrases, and identified \textbf{5} systematic failure modes including hallucinated objects, prompt sensitivity, Gestalt over-grouping, and crowding-based miscounting}
-```
-
----
 
 ## Limitations
 
